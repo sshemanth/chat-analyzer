@@ -48,4 +48,4 @@ The interface layout follows an earlier open-source WhatsApp chat analyser. The 
 
 ## License
 
-MIT
+MIT — see [LICENSE](LICENSE).
